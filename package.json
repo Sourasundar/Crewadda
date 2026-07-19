@@ -1,0 +1,16 @@
+{
+  "name": "aegisvault-fullstack",
+  "version": "1.0.0",
+  "description": "AegisVault - Cryptographic Patient-Controlled Health Record Vault & Emergency Sharing Platform",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start:server": "cd server && node index.js",
+    "start:client": "cd client && npm run dev",
+    "dev": "npx concurrently \"npm run start:server\" \"npm run start:client\"",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
